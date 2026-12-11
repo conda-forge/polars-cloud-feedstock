@@ -1,6 +1,6 @@
 context:
   name: polars-cloud
-  version: "0.14.1"
+  version: "0.14.2"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 # that is only published as a wheel.
 source:
   - url: https://pypi.org/packages/py3/p/polars-cloud/polars_cloud-${{ version }}-py3-none-any.whl
-    sha256: f4f9e9517b6b94a7e488bfee7ba1275d4a8c6009c477290eff214dbeb08bf6f7
+    sha256: 83c76a6285d3f973d24502745c2553799f3c88d91a3be43d02301c3ecfd4cab9
   # the wheel does not ship a license file
   - url: https://raw.githubusercontent.com/pola-rs/polars-cloud-client/client-${{ version }}/client/LICENSE
     sha256: 5cf22724ea53abcfbc2ed22b0c295672904e932427e3b2522b25e76b1baa3798
